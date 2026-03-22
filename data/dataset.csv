@@ -1,0 +1,31 @@
+text,label
+"I absolutely love this product! It works perfectly.",positive
+"This is the best purchase I've ever made.",positive
+"Amazing quality, fast shipping, very happy!",positive
+"Great value for money, highly recommend.",positive
+"Fantastic experience, will definitely buy again.",positive
+"The product broke after one day. Terrible quality.",negative
+"Worst purchase ever. Complete waste of money.",negative
+"Very disappointed. Does not work as described.",negative
+"Poor customer service and bad product quality.",negative
+"Absolutely awful. I want my money back.",negative
+"It's okay, nothing special but does the job.",neutral
+"Average product, neither good nor bad.",neutral
+"Meets expectations, nothing more nothing less.",neutral
+"Decent quality for the price paid.",neutral
+"Works fine, not amazing but acceptable.",neutral
+"Surprisingly good! Exceeded my expectations.",positive
+"Not what I expected, quite disappointing.",negative
+"Solid product, does exactly what it says.",positive
+"Mediocre at best. Could be much better.",negative
+"Pretty good overall, minor issues but fine.",neutral
+"Outstanding performance, truly impressed!",positive
+"Garbage product. Do not buy this.",negative
+"Reasonable quality for the cost.",neutral
+"Really happy with this, works great!",positive
+"Total disappointment, nothing works right.",negative
+"Not bad, but not great either.",neutral
+"Love it! Super easy to use.",positive
+"Returned immediately. Completely broken.",negative
+"Does the job well enough.",neutral
+"Best product in its category!",positive
